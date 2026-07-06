@@ -2,6 +2,8 @@
 
 A self-hosted Discord bot with a web admin panel. Runs on a Raspberry Pi, accessible via Tailscale.
 
+This project was made with help of AI vibecoding.
+
 ---
 
 ## Features
