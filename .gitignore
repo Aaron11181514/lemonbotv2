@@ -1,0 +1,8 @@
+node_modules/
+.env
+data/bot.db
+logs/
+panel/client/dist/
+*.log
+dist/
+build/

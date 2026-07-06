@@ -1,0 +1,23 @@
+{
+  "name": "lemonbot",
+  "version": "1.0.0",
+  "description": "Discord bot with admin panel",
+  "main": "bot/index.js",
+  "scripts": {
+    "start": "node bot/index.js",
+    "panel": "node panel/server.js",
+    "register": "node bot/register.js",
+    "build": "cd panel/client && npm run build"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.6.0",
+    "chokidar": "^4.0.1",
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.1",
+    "express-rate-limit": "^7.4.1",
+    "winston": "^3.17.0",
+    "winston-daily-rotate-file": "^5.0.0",
+    "zod": "^3.23.8"
+  }
+}
